@@ -5,10 +5,11 @@ adaptive mesh refinement for two-dimensional magnetohydrodynamics. It contains
 the simulation and training code (`src/`), the falsification and evaluation
 experiments (`study/`), and their contract tests (`tests/`).
 
-The repository is under scientific review. Existing result artifacts predate
-some corrections and must not be treated as final evidence. Campaign readiness
-requires a clean full test run, a successful coefficient preflight, a complete
-training artifact, and the confirmatory closed-loop study outputs.
+The preprint "An Ising Hamiltonian for adaptive mesh refinement in
+magnetohydrodynamics" uses only the static results listed in its data
+availability section. The results of the complete adaptive (closed-loop)
+simulation predate a correction to the patch selection and must not be
+treated as final evidence. The final training campaign has not been run.
 
 ## Layout
 
